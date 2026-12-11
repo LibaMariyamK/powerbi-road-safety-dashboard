@@ -33,7 +33,7 @@ An interactive Power BI dashboard that analyzes road accident and casualty data 
 | **3. Vehicle & Cause Analysis** | Vehicle types vs. fatalities and major contributing causes |
 | **4. Executive Summary** | Key stats, major insights, and actionable recommendations |
 
-> 🖼️ A PDF version of the final dashboard is included in this repo: [`dashboard_summary.pdf`](./RTA.pdf)
+> 🖼️ A PDF version of the final dashboard is included in this repo: [`dashboard_summary.pdf`](dashboard_summary.pdf)
 
 ---
 
